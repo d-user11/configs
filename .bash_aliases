@@ -29,3 +29,7 @@ alias pipir='pipi -r requirements.txt'
 alias tf='terraform'
 
 alias byte_to_human='numfmt --to=iec-i --suffix=B --format="%9.2f"'
+
+alias bat='batcat'
+alias b='bat'
+alias glow='glow -p'
